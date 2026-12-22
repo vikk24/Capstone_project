@@ -1,4 +1,10 @@
-from pathlib import Path
+import streamlit as st
+import pandas as pd
+import joblib
 
-out = Path("/mnt/data/app.py")
-out.write_text(app_code, encoding="utf-8")
+st.set_page_config(
+    page_title="AutoValue | Car Price Estimator",
+    page_icon="🚘",
+    layout="wide",
+    initial_sidebar_state="collapsed"
+)
